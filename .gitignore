@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+*.pyo
+*.pyd
+*.log
+*.tmp
+config.json
+*.broken.json
+build/
+dist/
+*.spec.bak
+Thumbs.db
+PRD.md
+

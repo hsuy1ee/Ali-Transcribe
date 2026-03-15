@@ -1,0 +1,9 @@
+{
+  "api_key": "YOUR_DASHSCOPE_API_KEY",
+  "hotkey": "caps lock",
+  "hold_threshold_ms": 300,
+  "sample_rate": 16000,
+  "indicator_enabled": true,
+  "retry_times": 1,
+  "bypass_proxy": true
+}
